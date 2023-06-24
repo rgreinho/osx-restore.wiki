@@ -52,6 +52,7 @@ sudo apt-get install \
    git \
    lsd \
    neovim \
+   osmium-tool \
    postgis \
    postgresql-client \
    python3-pip \
