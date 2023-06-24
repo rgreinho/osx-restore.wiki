@@ -51,6 +51,7 @@ sudo apt-get install \
    bat \
    curl \
    git \
+   git-extras \
    libssl-dev \
    lsd \
    neovim \
