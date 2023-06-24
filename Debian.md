@@ -47,7 +47,7 @@ export PYTHON_KEYRING_BACKEND=keyring.backends.null.Keyring
 ### Debian Packages added
 
 ```bash
-sudo apt-get install \
+sudo apt-get install -y \
    bat \
    curl \
    git \
@@ -55,6 +55,8 @@ sudo apt-get install \
    libssl-dev \
    lsd \
    neovim \
+   osm2pgrouting \
+   osm2pgsql \
    osmctools \
    osmium-tool \
    pkg-config \
