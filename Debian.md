@@ -1,4 +1,13 @@
-## Configure keyless SSH
+Quick configuration of Debian Bookworm (12)
+
+## SSH
+
+### Generate SSH key
+
+- <https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent>
+- <https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account>
+
+### Configure keyless SSH
 
 - <https://www.digitalocean.com/community/tutorials/how-to-configure-ssh-key-based-authentication-on-a-linux-server>
 
@@ -11,6 +20,9 @@ usermod -aG sudo username
 ```
 
 ## Install Docker
+
+- <https://docs.docker.com/engine/install/debian/>
+- <https://docs.docker.com/engine/install/linux-postinstall/>
 
 ## Install Rust
 
@@ -38,4 +50,5 @@ sudo apt-get install \
    postgis \
    postgresql-client \
    python3-pip \
+   python3-poetry
 ```
