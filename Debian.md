@@ -54,6 +54,7 @@ sudo apt-get install \
    lsd \
    neovim \
    osmium-tool \
+   pkg-config \
    postgis \
    postgresql-client \
    python3-pip \
@@ -64,5 +65,6 @@ sudo apt-get install \
 
 - [Bottom](https://github.com/ClementTsang/bottom)
 - [Dust](https://github.com/bootandy/dust)
+- [MDCat](https://github.com/swsnr/mdcat)
 - [Starship](https://starship.rs/)
 - [Zeillij](https://github.com/zellij-org/zellij)
