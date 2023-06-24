@@ -55,6 +55,7 @@ sudo apt-get install \
    libssl-dev \
    lsd \
    neovim \
+   osmctools \
    osmium-tool \
    pkg-config \
    postgis \
