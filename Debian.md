@@ -63,4 +63,5 @@ sudo apt-get install \
 
 - [Bottom](https://github.com/ClementTsang/bottom)
 - [Dust](https://github.com/bootandy/dust)
+- [Starship](https://starship.rs/)
 - [Zeillij](https://github.com/zellij-org/zellij)
