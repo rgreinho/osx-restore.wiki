@@ -23,6 +23,7 @@ usermod -aG sudo username
 
 - <https://docs.docker.com/engine/install/debian/>
 - <https://docs.docker.com/engine/install/linux-postinstall/>
+- <https://docs.docker.com/engine/install/debian/#set-up-the-repository>
 
 ## Install Rust
 
