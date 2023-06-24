@@ -50,6 +50,7 @@ export PYTHON_KEYRING_BACKEND=keyring.backends.null.Keyring
 sudo apt-get install -y \
    bat \
    curl \
+   gdal-bin \
    git \
    git-extras \
    libssl-dev \
