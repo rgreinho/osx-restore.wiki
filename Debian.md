@@ -41,14 +41,25 @@ curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 export PYTHON_KEYRING_BACKEND=keyring.backends.null.Keyring
 ```
 
-## Packages added
+## Extra Packages
+
+### Debian Packages added
 
 ```bash
 sudo apt-get install \
+   bat \
    curl \
    git \
+   lsd \
+   neovim \
    postgis \
    postgresql-client \
    python3-pip \
    python3-poetry
 ```
+
+### Unpackaged Rust tools
+
+- [Bottom](https://github.com/ClementTsang/bottom)
+- [Dust](https://github.com/bootandy/dust)
+- [Zeillij](https://github.com/zellij-org/zellij)
