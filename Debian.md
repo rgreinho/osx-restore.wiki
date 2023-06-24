@@ -51,6 +51,7 @@ sudo apt-get install \
    bat \
    curl \
    git \
+   libssl-dev \
    lsd \
    neovim \
    osmium-tool \
